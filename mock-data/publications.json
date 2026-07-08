@@ -1,0 +1,154 @@
+[
+  {
+    "id": "PUB001",
+    "title": "Machine Learning for Early Detection of Type 2 Diabetes",
+    "year": 2025,
+    "authors": [
+      "Dr Researcher 1",
+      "Dr Researcher 4"
+    ],
+    "journal": "Journal of Digital Health",
+    "project_id": "PRJ001",
+    "keywords": [
+      "Diabetes",
+      "Machine Learning",
+      "Primary Care"
+    ]
+  },
+  {
+    "id": "PUB002",
+    "title": "Predicting Heart Failure Admissions Using Electronic Health Records",
+    "year": 2024,
+    "authors": [
+      "Dr Researcher 2"
+    ],
+    "journal": "BMJ Health Informatics",
+    "project_id": "PRJ002",
+    "keywords": [
+      "Heart Failure",
+      "Prediction",
+      "EHR"
+    ]
+  },
+  {
+    "id": "PUB003",
+    "title": "Population Health Analytics for Respiratory Disease",
+    "year": 2025,
+    "authors": [
+      "Dr Researcher 3",
+      "Dr Researcher 8"
+    ],
+    "journal": "NPJ Digital Medicine",
+    "project_id": "PRJ003",
+    "keywords": [
+      "Respiratory",
+      "Population Health",
+      "Analytics"
+    ]
+  },
+  {
+    "id": "PUB004",
+    "title": "AI Assisted Stroke Recovery Outcome Prediction",
+    "year": 2025,
+    "authors": [
+      "Dr Researcher 5"
+    ],
+    "journal": "Lancet Digital Health",
+    "project_id": "PRJ005",
+    "keywords": [
+      "Stroke",
+      "Artificial Intelligence",
+      "Rehabilitation"
+    ]
+  },
+  {
+    "id": "PUB005",
+    "title": "Reducing Waiting Lists Through Predictive Analytics",
+    "year": 2024,
+    "authors": [
+      "Dr Researcher 12"
+    ],
+    "journal": "Health Informatics Journal",
+    "project_id": "PRJ013",
+    "keywords": [
+      "Operations",
+      "Scheduling",
+      "NHS"
+    ]
+  },
+  {
+    "id": "PUB006",
+    "title": "Machine Learning Approaches for Asthma Risk Stratification",
+    "year": 2025,
+    "authors": [
+      "Dr Researcher 17"
+    ],
+    "journal": "Thorax",
+    "project_id": "PRJ017",
+    "keywords": [
+      "Asthma",
+      "Risk Prediction",
+      "Machine Learning"
+    ]
+  },
+  {
+    "id": "PUB007",
+    "title": "Medication Safety Monitoring Using Artificial Intelligence",
+    "year": 2025,
+    "authors": [
+      "Dr Researcher 18"
+    ],
+    "journal": "Journal of Medical Systems",
+    "project_id": "PRJ018",
+    "keywords": [
+      "Medication Safety",
+      "Patient Safety",
+      "Artificial Intelligence"
+    ]
+  },
+  {
+    "id": "PUB008",
+    "title": "Critical Care Outcome Prediction Using Synthetic Data",
+    "year": 2024,
+    "authors": [
+      "Dr Researcher 19"
+    ],
+    "journal": "Critical Care",
+    "project_id": "PRJ019",
+    "keywords": [
+      "ICU",
+      "Critical Care",
+      "Outcome Prediction"
+    ]
+  },
+  {
+    "id": "PUB009",
+    "title": "Remote Patient Monitoring for Chronic Disease Management",
+    "year": 2025,
+    "authors": [
+      "Dr Researcher 20"
+    ],
+    "journal": "Digital Health",
+    "project_id": "PRJ020",
+    "keywords": [
+      "Remote Monitoring",
+      "Digital Health",
+      "Wearables"
+    ]
+  },
+  {
+    "id": "PUB010",
+    "title": "Improving Population Health Through Data Driven Research",
+    "year": 2024,
+    "authors": [
+      "Dr Researcher 11"
+    ],
+    "journal": "BMC Public Health",
+    "project_id": "PRJ012",
+    "keywords": [
+      "Population Health",
+      "Public Health",
+      "Data Science"
+    ]
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "blocked_project_status": [
+    "Completed"
+  ],
+  "restricted_datasets": [
+    "DS005",
+    "DS012"
+  ]
+}
